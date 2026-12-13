@@ -1,5 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "automerge": true,
+  "automergeStrategy": "squash",
   "description": "Commits sign off, as the DCO check requires of every commit.",
   "extends": [
     "config:recommended",
